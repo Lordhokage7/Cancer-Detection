@@ -1,0 +1,45 @@
+{
+  "comparison": [
+    {
+      "model": "custom_cnn",
+      "best_epoch": 14,
+      "val_roc_auc": 0.982761,
+      "best_f1_threshold": 0.83,
+      "val_recall_at_best_f1": 0.918986,
+      "val_f1_at_best_f1": 0.925319,
+      "high_recall_threshold": 0.66,
+      "val_recall_at_high_recall": 0.950703
+    },
+    {
+      "model": "resnet18",
+      "best_epoch": 7,
+      "val_roc_auc": 0.963542,
+      "best_f1_threshold": 0.41,
+      "val_recall_at_best_f1": 0.883902,
+      "val_f1_at_best_f1": 0.882285,
+      "high_recall_threshold": 0.16,
+      "val_recall_at_high_recall": 0.95175
+    },
+    {
+      "model": "resnet18_full",
+      "best_epoch": 7,
+      "val_roc_auc": 0.97947,
+      "best_f1_threshold": 0.63,
+      "val_recall_at_best_f1": 0.905371,
+      "val_f1_at_best_f1": 0.91752,
+      "high_recall_threshold": 0.3,
+      "val_recall_at_high_recall": 0.951227
+    },
+    {
+      "model": "resnet18_nomaxpool",
+      "best_epoch": 6,
+      "val_roc_auc": 0.98367,
+      "best_f1_threshold": 0.7,
+      "val_recall_at_best_f1": 0.921379,
+      "val_f1_at_best_f1": 0.929339,
+      "high_recall_threshold": 0.46,
+      "val_recall_at_high_recall": 0.950254
+    }
+  ],
+  "selected_model_b": "resnet18_nomaxpool"
+}

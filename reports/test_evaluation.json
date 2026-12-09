@@ -1,0 +1,156 @@
+{
+  "test_samples": 33004,
+  "model_a": "custom_cnn",
+  "model_b": "resnet18_nomaxpool",
+  "results": {
+    "custom_cnn": {
+      "image_size": 96,
+      "default_0_50": {
+        "threshold": 0.5,
+        "accuracy": 0.9062234880620531,
+        "precision": 0.829949890787614,
+        "recall": 0.9664846263185457,
+        "f1": 0.8930287215290499,
+        "roc_auc": 0.9819832659714036,
+        "tn": 16990,
+        "fp": 2647,
+        "fn": 448,
+        "tp": 12919
+      },
+      "best_f1": {
+        "threshold": 0.83,
+        "accuracy": 0.9381893103866198,
+        "precision": 0.9298671726755218,
+        "recall": 0.9165108102042343,
+        "f1": 0.9231406826915831,
+        "roc_auc": 0.9819832659714036,
+        "tn": 18713,
+        "fp": 924,
+        "fn": 1116,
+        "tp": 12251
+      },
+      "best_f1_ci": {
+        "roc_auc_ci95": [
+          0.9806976333202587,
+          0.9831779712760466
+        ],
+        "recall_ci95": [
+          0.9118123533083459,
+          0.9209570356741261
+        ],
+        "f1_ci95": [
+          0.9198779739006232,
+          0.9261190415253961
+        ]
+      },
+      "high_recall": {
+        "threshold": 0.66,
+        "accuracy": 0.9282511210762332,
+        "precision": 0.880509236836643,
+        "recall": 0.952046083638812,
+        "f1": 0.9148813803019411,
+        "roc_auc": 0.9819832659714036,
+        "tn": 17910,
+        "fp": 1727,
+        "fn": 641,
+        "tp": 12726
+      },
+      "high_recall_ci": {
+        "roc_auc_ci95": [
+          0.9806976333202587,
+          0.9831779712760466
+        ],
+        "recall_ci95": [
+          0.9485182115790165,
+          0.9555010830922527
+        ],
+        "f1_ci95": [
+          0.9114936067359626,
+          0.9179012126561118
+        ]
+      }
+    },
+    "resnet18_nomaxpool": {
+      "image_size": 96,
+      "default_0_50": {
+        "threshold": 0.5,
+        "accuracy": 0.935795661131984,
+        "precision": 0.8984696046478674,
+        "recall": 0.9486795840502731,
+        "f1": 0.9228921800516721,
+        "roc_auc": 0.9842926134858263,
+        "tn": 18204,
+        "fp": 1433,
+        "fn": 686,
+        "tp": 12681
+      },
+      "best_f1": {
+        "threshold": 0.7,
+        "accuracy": 0.9419161313780148,
+        "precision": 0.9345021250758956,
+        "recall": 0.9211490985262213,
+        "f1": 0.9277775684737972,
+        "roc_auc": 0.9842926134858263,
+        "tn": 18774,
+        "fp": 863,
+        "fn": 1054,
+        "tp": 12313
+      },
+      "best_f1_ci": {
+        "roc_auc_ci95": [
+          0.98317739572719,
+          0.9853913979764413
+        ],
+        "recall_ci95": [
+          0.9161989427269404,
+          0.9255596566630072
+        ],
+        "f1_ci95": [
+          0.9246242839421817,
+          0.9307850987761697
+        ]
+      },
+      "high_recall": {
+        "threshold": 0.46,
+        "accuracy": 0.9326445279360077,
+        "precision": 0.8894324853228963,
+        "recall": 0.952046083638812,
+        "f1": 0.9196747967479675,
+        "roc_auc": 0.9842926134858263,
+        "tn": 18055,
+        "fp": 1582,
+        "fn": 641,
+        "tp": 12726
+      },
+      "high_recall_ci": {
+        "roc_auc_ci95": [
+          0.98317739572719,
+          0.9853913979764413
+        ],
+        "recall_ci95": [
+          0.9480441445083054,
+          0.9554220382282328
+        ],
+        "f1_ci95": [
+          0.9162965652833015,
+          0.9229163506473321
+        ]
+      }
+    }
+  },
+  "gradcam_category_counts": {
+    "custom_cnn": {
+      "TP": 12251,
+      "TN": 18713,
+      "FP": 924,
+      "FN": 1116
+    },
+    "resnet18_nomaxpool": {
+      "TP": 12313,
+      "TN": 18774,
+      "FP": 863,
+      "FN": 1054
+    }
+  },
+  "recall_tradeoff_note": "Recall is prioritized because false negatives (missed cancer patches) carry severe clinical risk compared to false positives (which trigger secondary review). Lowering the decision threshold to the validation-tuned high_recall operating point raises sensitivity >= ~95% at the cost of lower precision and more false alarms."
+}

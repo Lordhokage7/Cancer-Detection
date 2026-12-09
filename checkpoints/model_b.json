@@ -1,0 +1,4 @@
+{
+  "model_b": "resnet18_nomaxpool",
+  "val_roc_auc": 0.98367
+}

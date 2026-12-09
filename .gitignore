@@ -1,0 +1,36 @@
+# Virtual environments
+.venv/
+.venv*/
+venv/
+env/
+
+# Credentials (never committed)
+.kaggle/
+kaggle.json
+access_token
+
+# Data & model checkpoints (never committed)
+data/
+logs/
+*.zip
+*.tar.gz
+*.pt
+*.pth
+*.ckpt
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Logs / temporary
+*.log
+optuna*.db

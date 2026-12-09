@@ -1,0 +1,32 @@
+{
+  "final_model_name": "resnet18_nomaxpool_tuned",
+  "arch": "resnet18_nomaxpool",
+  "checkpoint_path": "C:\\Users\\nebiy\\Desktop\\ML\\cancer-detection\\checkpoints\\resnet18_nomaxpool_tuned_best.pt",
+  "image_size": 96,
+  "val_roc_auc": 0.9914187330449489,
+  "thresholds": {
+    "val_roc_auc": 0.9914187330449489,
+    "default_0_50": {
+      "threshold": 0.5,
+      "accuracy": 0.957914192219125,
+      "precision": 0.9400484901917566,
+      "recall": 0.9571364452423698,
+      "f1": 0.9485155120649394
+    },
+    "best_f1": {
+      "threshold": 0.68,
+      "accuracy": 0.9611865228457157,
+      "precision": 0.9612302526139053,
+      "recall": 0.9421753441053261,
+      "f1": 0.951607419440142
+    },
+    "high_recall": {
+      "threshold": 0.59,
+      "accuracy": 0.9602169434007999,
+      "precision": 0.9509913954358399,
+      "recall": 0.9507779772591263,
+      "f1": 0.9508846743724985
+    },
+    "best_epoch": 10
+  }
+}
